@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EER kvíz – 30 kérdés</title>
+<meta name="claude:search" content="Magyar nyelvű, 30 kérdéses feleletválasztós kvíz az Enhanced Entity-Relationship (EER) adatmodellről: specializáció, generalizáció, kategória, megosztott alosztály és relációs leképzés. Egyenként válaszolsz A–D között, azonnali magyarázatot és végén pontszámot kapsz. Adatbázis-tanuláshoz készült vizsgafelkészítő.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<section id="start" class="card">
+ <svg class="diagram" viewBox="0 0 440 190" role="img" aria-label="EER diagram: SZEMÉLY főosztály, két alosztály">
+  <rect class="b" x="150" y="8" width="140" height="42"/><text x="220" y="34" text-anchor="middle">SZEMÉLY</text>
+  <line class="l" x1="220" y1="50" x2="220" y2="86"/><circle class="b" cx="220" cy="104" r="18"/><text x="220" y="109" text-anchor="middle">d</text>
+  <path class="l" d="M202 104 L100 104 L100 150 M238 104 L340 104 L340 150"/>
+  <rect class="b" x="40" y="150" width="120" height="34"/><text x="100" y="172" text-anchor="middle">HALLGATÓ</text>
+  <rect class="b" x="280" y="150" width="120" height="34"/><text x="340" y="172" text-anchor="middle">OKTATÓ</text>
+ </svg>
+ <h1>EER kvíz</h1>
+ <p>30 feleletválasztós kérdés az Enhanced Entity-Relationship modellről: specializáció, kategória, megosztott alosztály és a relációs leképzés négy stratégiája.</p>
+ <p>Minden válasz után azonnal látod a magyarázatot. A kérdések és a válaszlehetőségek sorrendje minden indításnál változik.</p>
+ <div class="row"><button class="btn" id="go">Kvíz indítása</button></div>
+</section>
+
+<section id="quiz" hidden>
+ <div class="meta"><span id="cnt"></span><span id="pts"></span></div>
+ <div class="bar"><i id="fill"></i></div>
+ <div class="card">
+  <h2 id="q"></h2>
+  <ul class="opts" id="opts"></ul>
+  <div class="why" id="why" hidden></div>
+  <div class="row"><button class="btn" id="next" hidden>Következő kérdés</button></div>
+ </div>
+ <p class="meta" style="margin-top:14px">Billentyűk: A, B, C, D a válaszhoz, Enter a továbblépéshez.</p>
+</section>
+
+<section id="end" class="card" hidden>
+ <h2>Eredményed</h2>
+ <div class="score" id="sc"></div>
+ <p id="msg"></p>
+ <div class="row"><button class="btn" id="again">Új kör</button><button class="btn ghost" id="tog">Hibák áttekintése</button></div>
+ <ul class="rev" id="rev" hidden></ul>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
